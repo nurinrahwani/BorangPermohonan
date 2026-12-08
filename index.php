@@ -72,7 +72,7 @@ $sebab = $data['sebab'] ?? "";
 <html>
 <head>
 
-    <title>Borang Permohonan</title>
+    <title>Borang Permohonan Pelajar</title>
 
     <meta charset="UTF-8">
 
